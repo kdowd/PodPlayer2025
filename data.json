@@ -1,0 +1,75 @@
+{
+  "channels": [
+    {
+      "title": "Evil Genius",
+      "img": "./audio/EvilGenius/evilgenius.jpg",
+      "id": 1,
+      "podcasts": [
+        {
+          "title": "Karl Lagerfeld",
+          "file": "./audio/EvilGenius/EvilGeniusWithRussellKane-20240321-KarlLagerfeld.mp3",
+          "info": "Kerry Godliman, Darren Harriott and Helen Bauer spill the tea on the Chanel fashion guru. He might have been the greatest designer of his generation but was he the greatest human."
+        },
+        {
+          "title": "Ronald Reagan",
+          "file": "./audio/EvilGenius/EvilGeniusWithRussellKane-20240314-RonaldReagan.mp3",
+          "info": "Grainne Maguire, Athena Kugblenu and Robin Morgan decide, Reagan? Or wrong 'un? Plus, could we replace a leader with an actual puppet, like Ed the Duck? And other important questions."
+        },
+
+        {
+          "title": "Marie Antoinette",
+          "file": "./audio/EvilGenius/EvilGeniusWithRussellKane-20240307-MarieAntoinette.mp3",
+          "info": "Info: Rachel Parris, Daliso Chaponda and Catherine Bohart on the original drama queen. Was the Last Queen of France just a spoiled child with huge hair who didn't know any better?"
+        }
+      ]
+    },
+    {
+      "title": "NZ History",
+      "img": "./audio/NZHistory/index.jpg",
+      "id": 2,
+      "podcasts": [
+        {
+          "title": "Kāwhia",
+          "file": "./audio/NZHistory/te-rauparaha-ep-1-kawhia.mpga",
+          "info": "A prophecy is delivered: from the union of Parekōhatu (Ngāti Raukawa) and Werawera (Ngāti Toa) will come forth ‘He taniwha’ - “Someone extraordinary. A great leader, someone with vision, strategy, communication, and oral ability”. The Kawhia iwi Ngāti Toa will need him - after the huge battle at Hingakākā their position on the west coast of Waikato is under threat. We hear about the world that Te Rauparaha is born into, and follow his journey from childhood to stepping up as a leader."
+        }
+      ]
+    },
+    {
+      "title": "Talking Cars",
+      "img": "./audio/talkingcars/talkingcars.jpg",
+      "id": 3,
+      "podcasts": [
+        {
+          "title": "2024 Hyundai Kona Electric",
+          "file": "./audio/talkingcars/2403CRO_Talking_Cars_Episode_440.mp3",
+          "info": "Info: Hyundai brings significant improvements to the Kona EV over the previous-generation model. We share our first impressions of the 2024 Hyundai Kona Electric, the power plant, driving dynamics, controls, and what it has to offer for buyers looking to purchase a sensible electric vehicle. Also, we discuss why it is important for EV owners to pay close attention to the 12-volt battery in their electric cars. Our experts had fun making up their own frankencar, choosing the motor, transmission, chassis, interior, and body from any car they wished and making their own creation."
+        }
+      ]
+    },
+    {
+      "title": "Ted Talks",
+      "img": "./audio/tedTalks/ted.png",
+      "id": 4,
+      "podcasts": [
+        {
+          "title": "TED's Sunday Pick: The Spermageddon is coming",
+          "file": "./audio/tedTalks/AmINormalS001E005_Podcast_Sperm_2021V_VO_Intro.mp3",
+          "info": "You should start thinking about kids at your age! Your biological clock is ticking!” When we talk about fertility, there's one section of the population that's consistently subjected to fear mongering: the people with the ovaries. But is that worry backed up by data? Should we be stressed out about sperm too? Scientist Joe Osmundson divulges his own fears and findings on the journey to save his sperm, and Mona breaks down the scientific, cultural, and psychological elements that have shaped the way we think and talk about fertility."
+        }
+      ]
+    },
+    {
+      "title": "World History",
+      "img": "./audio/WorldHistory/logo.jpg",
+      "id": 5,
+      "podcasts": [
+        {
+          "title": "Blackout Berlin",
+          "file": "./audio/WorldHistory/blackoutberlin.mpga",
+          "info": "What was the first winter of the Second World War like for Germans?What were the expectations and fears of the Berliners as they shivered through one of the coldest spells of weather in living memory?"
+        }
+      ]
+    }
+  ]
+}
